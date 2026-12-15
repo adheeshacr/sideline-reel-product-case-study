@@ -1,0 +1,16 @@
+ID,Requirement,Priority,User story,Test cases
+FR-01,Show the AI-suggested player for each clip awaiting review,Must,US-01,TC-01
+FR-02,Coach can confirm the suggested player; clip becomes Verified,Must,US-02,TC-02
+FR-03,Confirm Player assigns the player currently selected in the player dropdown,Must,US-02,TC-03
+FR-04,Coach can change an incorrect assignment; clip becomes Verified for the chosen player,Must,US-03,TC-04
+FR-05,Coach can mark a clip as unidentified,Must,US-04,TC-05
+FR-06,Only Verified clips are included in personalised reels,Must,US-06,TC-06
+FR-07,Unidentified and Needs Review clips are excluded from all reels,Must,US-06,"TC-05, TC-06"
+FR-08,"Each coach decision is recorded in the audit history (AI suggestion, final decision, reviewer, time)",Must,US-05,TC-07
+FR-09,Repeating the same decision does not create duplicate history entries,Must,US-05,TC-08
+FR-10,Coach can view the audit history,Must,US-05,TC-07
+FR-11,Review Dashboard updates its counts and queue after each decision,Must,US-07,TC-09
+FR-12,Verified Reels screen shows reels built only from Verified clips,Must,US-06,TC-06
+FR-13,(Prototype only) Reset Sample Data returns sample data to its starting state,Should,US-08,TC-10
+FR-14,Show the detected jersey number and a confidence indicator as information only,Must,US-01,TC-01
+FR-15,"Every Verified clip has a matching coach decision in the audit history, and clip AI data matches the audit record",Must,US-05,"TC-11, TC-12"
